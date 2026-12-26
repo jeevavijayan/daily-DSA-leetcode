@@ -1,0 +1,14 @@
+class Solution(object):
+    def rotate(self, nums, k):
+        k = k % len(nums)
+
+        if k == 0:
+            return
+
+        t = nums[-k:]
+
+        for i in range(len(nums) - k - 1, -1, -1):
+            nums[i + k] = nums[i]
+
+        for i in range(k):
+            nums[i] = t[i]
