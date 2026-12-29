@@ -1,0 +1,15 @@
+class Solution(object):
+    def rearrangeArray(self, nums):
+        p=[]
+        n=[]
+
+        for i in range(len(nums)):
+            if nums[i]<=0:
+                n.append(nums[i])
+            else :
+                p.append(nums[i])
+        r=[]
+        for i in range(len(p)):
+            r.append(p[i])
+            r.append(n[i])
+        return r
