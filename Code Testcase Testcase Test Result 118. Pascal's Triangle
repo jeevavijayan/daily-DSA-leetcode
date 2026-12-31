@@ -1,0 +1,13 @@
+class Solution(object):
+    def generate(self, nr):
+        
+        r=[]
+        for i in range(nr):
+            row=[1]
+            if len(r)>0:
+                pr=r[-1]
+                for j in range(len(pr)-1):
+                    row.append(pr[j]+pr[j+1])
+                row.append(1)
+            r.append(row)
+        return r
